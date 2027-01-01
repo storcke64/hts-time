@@ -1455,7 +1455,7 @@ int main(int argc, char **argv) {
     g_mutex_init(&copy_mutex);
     g_mutex_init(&log_mutex);
 
-    GtkApplication *app = gtk_application_new("com.storcke64.hts_time", G_APPLICATION_DEFAULT_FLAGS);
+    GtkApplication *app = gtk_application_new("io.github.storcke64.hts_time", G_APPLICATION_DEFAULT_FLAGS);
     g_signal_connect(app, "activate", G_CALLBACK(activate), NULL);
     int status = g_application_run(G_APPLICATION(app), clean_argc, clean_argv);
     g_object_unref(app);

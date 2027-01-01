@@ -3,9 +3,9 @@
  * Fix: Explicitly linking control-panel-themes for the UI.
  */
 {
-    "app-id": "com.storcke64.hts_time",
+    "app-id": "io.github.storcke64.hts_time",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "49",
+    "runtime-version": "51",
     "sdk": "org.gnome.Sdk",
     "command": "hts-time",
     "finish-args": [
@@ -74,8 +74,9 @@
             "name": "flathub-metadata",
             "buildsystem": "simple",
             "build-commands": [
-                "install -D -m 644 com.storcke64.hts_time.metainfo.xml /app/share/metainfo/com.storcke64.hts_time.metainfo.xml",
-                "install -D -m 644 com.storcke64.hts_time.desktop /app/share/applications/com.storcke64.hts_time.desktop"
+                "install -D -m 644 io.github.storcke64.hts_time.metainfo.xml /app/share/metainfo/io.github.storcke64.hts_time.metainfo.xml",
+                "install -D -m 644 io.github.storcke64.hts_time.desktop /app/share/applications/io.github.storcke64.hts_time.desktop",
+                "install -D -m 644 com.storcke64.hts-time.png /app/share/icons/hicolor/512x512/apps/io.github.storcke64.hts_time.png"
             ],
             "sources": [ { "type": "dir", "path": "." } ]
         }

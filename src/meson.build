@@ -11,7 +11,7 @@ sources = files('main.c', 'hts-logic.c')
 c_args = [
   '-D_GNU_SOURCE',
   '-DDATADIR="' + get_option('prefix') / get_option('datadir') / 'hts-time' + '"',
-  '-DPACKAGE_NAME="com.storcke64.hts_time"'
+  '-DPACKAGE_NAME="io.github.storcke64.hts_time"'
 ]
 
 executable('hts-time', sources,
