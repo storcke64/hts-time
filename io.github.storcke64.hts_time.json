@@ -9,6 +9,7 @@
     "sdk": "org.gnome.Sdk",
     "command": "hts-time",
     "finish-args": [
+        "--socket=session-bus",
         "--share=ipc",
         "--share=network",
         "--socket=wayland",
